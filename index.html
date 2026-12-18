@@ -125,7 +125,7 @@ function fmtShort(n) {
   for (const [v, s] of units) if (n >= v) return (+(n / v).toFixed(3)).toString() + s;
   return fmtFull(n);
 }
-const pct = ac => (+((1 - ac / BASE_AC) * 100).toFixed(2)) + "%";
+const pct = ac => ((1 - ac / BASE_AC) * 100).toFixed(2) + "%";
 
 const $ = id => document.getElementById(id);
 const sendHeight = () => {
